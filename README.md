@@ -58,10 +58,10 @@ python Phyepi_tree.py \
 |---------|------|-----|---|--|-|---|----------------------|
 | 00001   | 125  | 80|60|84|0 |1000| strainA,strainC,...     |
 
-### `motif_info` CSV
-| Site | strainA | strainB|strainC|strainD|strainE|strainF|strainG |
+### `motif_info` TSV
+| Gene_ID | Site | strainB|strainC|strainD|strainE|strainF|strainG |
 |---------|------|-----|---|--|-|---|----------------------|
-| 125   | 1  | 1|0|1|0 |1| 0     |
+| 00001   | 125  | 1|0|1|0 |1| 0     |
 
 ## Output
 
